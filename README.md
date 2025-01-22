@@ -1,7 +1,6 @@
 # TestINFOTECS_RnD
 
-A simple diff module in Python
-
+Test work for Infotecs for the position of RnD
 ## Getting Started
 
 ### Prerequisites
@@ -14,16 +13,11 @@ pip install -r requirements.txt
 
 ## Running
 
-2 files are passed as arguments for comparison, after which the program outputs diff to standard stdout
+The path to the .pcap file is passed as an argument
+```commandline
+python3 main.py test.pcap
+```
 
-```commandline
-python3 main.py file1.log file2.log
-```
-You can use the **-i** flag when launching the utility, but I do not recommend doing this, the function turned out to be
-very crude
-```commandline
-python3 main.py -i file1.log file2.log
-```
 
 ## Authors
 
